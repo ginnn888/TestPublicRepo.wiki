@@ -50,3 +50,12 @@ try sum item
       six space
       six space
 
+    four
+    asdasda
+asd
+asd
+asd
+as
+da
+sd
+
